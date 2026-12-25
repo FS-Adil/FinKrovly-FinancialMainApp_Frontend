@@ -128,21 +128,21 @@ export const childApps = [
       tokenKey: 'parent_token'
     }
   },
-  {
-    id: 'app8',
-    name: 'Ростов',
-    description: 'Ростов',
-    icon: '📊',
-    url: import.meta.env.VITE_APP8_URL,
-    path: '/app8',
-    menuLabel: 'Ростов',
-    smallMenuLabel: 'Р',
-    requireParentAuth: true,
-    authConfig: {
-      tokenTransferMethod: 'postMessage',
-      tokenKey: 'parent_token'
-    }
-  },
+  // {
+  //   id: 'app8',
+  //   name: 'Ростов',
+  //   description: 'Ростов',
+  //   icon: '📊',
+  //   url: import.meta.env.VITE_APP8_URL,
+  //   path: '/app8',
+  //   menuLabel: 'Ростов',
+  //   smallMenuLabel: 'Р',
+  //   requireParentAuth: true,
+  //   authConfig: {
+  //     tokenTransferMethod: 'postMessage',
+  //     tokenKey: 'parent_token'
+  //   }
+  // },
   {
     id: 'app9',
     name: 'Москва',
@@ -150,8 +150,8 @@ export const childApps = [
     icon: '📊',
     url: import.meta.env.VITE_APP9_URL,
     path: '/app9',
-    menuLabel: 'Москва',
-    smallMenuLabel: 'М',
+    menuLabel: 'Москва AK',
+    smallMenuLabel: 'М AK',
     requireParentAuth: true,
     authConfig: {
       tokenTransferMethod: 'postMessage',
